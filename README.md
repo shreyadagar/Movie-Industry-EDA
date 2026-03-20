@@ -73,8 +73,3 @@ Due to licensing restrictions and file size considerations, the raw dataset is n
 - **notebook.ipynb**: The main Jupyter Notebook containing all the analysis steps, code, and commentary.
 - **README.md**: This file, which provides an overview of the project.
 - **requirements.txt**: A list of Python dependencies required to run the notebook (e.g., pandas, numpy, seaborn, matplotlib, scikit-learn).
-  
-### Running the Analysis
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/LetMeCodeNow-Githob/Data-Analytics-Repo.git
